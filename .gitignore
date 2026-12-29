@@ -1,0 +1,9 @@
+target/
+.DS_Store
+
+# Test ROMs and copyrighted game data: never commit.
+.test-data
+bios/
+*.nes
+*.fds
+*.sav

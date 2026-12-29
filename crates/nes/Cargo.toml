@@ -1,0 +1,14 @@
+[package]
+name = "intact-nes"
+version.workspace = true
+edition.workspace = true
+repository.workspace = true
+description = "An NES (Famicom) emulator core"
+license = "MIT OR Apache-2.0"
+keywords = ["nes", "famicom", "emulator", "6502"]
+categories = ["emulators"]
+rust-version = "1.88"
+readme = "../../README.md"
+
+[dependencies]
+intact-state = "0.1.0"
